@@ -105,9 +105,40 @@
                 <button id="lang-en" class="btn btn-sm" onclick="setLanguage('en')">EN</button>
             </div>
             
-            <h1 class="display-4 fw-bold" data-i18n="header_title"></h1>
-            <p class="lead" data-i18n="header_subtitle"></p>
-            <p class="text-sm" data-i18n="header_slogan"></p>
+            <div class="row align-items-center justify-content-center">
+                
+                <!-- Logo Column -->
+                <div class="col-md-auto text-center mb-3 mb-md-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="80" height="80" aria-label="VIST Logo Chip">
+                        <!-- Main Chip Body (Green) -->
+                        <rect x="15" y="15" width="70" height="70" rx="8" fill="#10b981" stroke="#065f46" stroke-width="2"/>
+                        
+                        <!-- Central stylized V (White/light) -->
+                        <path d="M 50 35 L 35 60 L 45 60 L 50 50 L 55 60 L 65 60 Z" fill="#f0fff4"/>
+                        
+                        <!-- Pins (Bottom) -->
+                        <rect x="22" y="85" width="6" height="10" fill="#6b7280"/>
+                        <rect x="37" y="85" width="6" height="10" fill="#6b7280"/>
+                        <rect x="53" y="85" width="6" height="10" fill="#6b7280"/>
+                        <rect x="68" y="85" width="6" height="10" fill="#6b7280"/>
+                        
+                        <!-- Pins (Top) -->
+                        <rect x="22" y="5" width="6" height="10" fill="#6b7280"/>
+                        <rect x="37" y="5" width="6" height="10" fill="#6b7280"/>
+                        <rect x="53" y="5" width="6" height="10" fill="#6b7280"/>
+                        <rect x="68" y="5" width="6" height="10" fill="#6b7280"/>
+                    </svg>
+                </div>
+                
+                <!-- Text Column -->
+                <div class="col-md-9 text-center text-md-start">
+                    <h1 class="display-4 fw-bold" data-i18n="header_title"></h1>
+                    <p class="lead" data-i18n="header_subtitle"></p>
+                    <p class="text-sm" data-i18n="header_slogan"></p>
+                </div>
+                
+            </div>
+            
             <hr class="my-3" style="border-color: #1e3a8a; opacity: 0.5;">
             
             <section id="about" class="mt-5 mb-4">
